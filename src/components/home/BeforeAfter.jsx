@@ -3,14 +3,14 @@ import SectionHeading from '../common/SectionHeading';
 
 const transformations = [
   {
-    beforeImg: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=600&q=80",
-    afterImg: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80",
+    beforeImg: "/images/transformations/kitchen-before.jpg",
+    afterImg: "/images/transformations/kitchen-after.jpg",
     title: "Kitchen Deep Clean & Degreasing",
     subtitle: "Heavy grease buildup & tile grout restored to pristine shine"
   },
   {
-    beforeImg: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80",
-    afterImg: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80",
+    beforeImg: "/images/transformations/office-before.jpg",
+    afterImg: "/images/transformations/office-after.jpg",
     title: "Commercial Office Renovation Clean",
     subtitle: "Post-construction drywall dust removed completely"
   }
