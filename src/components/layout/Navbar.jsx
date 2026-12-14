@@ -31,6 +31,7 @@ const Navbar = () => {
   }, []);
 
   return (
+    <>
     <header className={`site-header ${isScrolled ? 'scrolled' : ''}`}>
       <div className="container">
         <nav className="navbar" aria-label="Main Navigation">
@@ -120,6 +121,7 @@ const Navbar = () => {
           </div>
         </nav>
       </div>
+    </header>
 
       {/* Mobile Navigation Drawer */}
       <div className={`mobile-nav-overlay ${isMobileOpen ? 'open' : ''}`} onClick={() => setIsMobileOpen(false)}>
@@ -205,7 +207,7 @@ const Navbar = () => {
           </div>
         </div>
       </div>
-    </header>
+    </>
   );
 };
 
